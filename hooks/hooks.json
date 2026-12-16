@@ -1,0 +1,4 @@
+{
+  "description": "Prompt-Optimierer: schreibt Nachrichten vor dem Senden um",
+  "modules": ["./register.js"]
+}

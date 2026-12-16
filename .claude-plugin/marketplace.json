@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prompt-optimierer",
+  "description": "Prompt-Optimierer: verbessert deine Nachrichten an Claude automatisch.",
+  "owner": {
+    "name": "Prompt-Optimierer"
+  },
+  "plugins": [
+    {
+      "name": "prompt-optimizer",
+      "source": "./",
+      "description": "Schreibt deine Nachrichten vor dem Senden mit Haiku oder Sonnet und dem Chat-Kontext in einen besseren Prompt um.",
+      "category": "productivity"
+    }
+  ]
+}

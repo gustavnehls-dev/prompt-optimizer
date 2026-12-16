@@ -1,0 +1,23 @@
+# Geheimnisse, nie committen
+.env
+.env.*
+
+# Abhängigkeiten
+node_modules/
+
+# Gepackte Plugin-Versionen (werden aus dem Repository gebaut)
+*.zip
+dist/
+
+# Lokale Claude-Code-Einstellungen (Rechte nur für diesen Rechner)
+.claude/settings.local.json
+
+# Schreibt Claude Code, wenn es das Hooks-Modul aus diesem Ordner lädt
+.claude-plugin/types/
+/tsconfig.json
+
+# System- und Editor-Dateien
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

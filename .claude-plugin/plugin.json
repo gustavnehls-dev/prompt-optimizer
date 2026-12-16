@@ -1,0 +1,17 @@
+{
+  "name": "prompt-optimizer",
+  "version": "1.4.0",
+  "description": "Schreibt deine Nachrichten vor dem Senden mit Haiku oder Sonnet und dem Chat-Kontext in einen besseren Prompt um. Kleine Leiste über dem Eingabefeld: An, Aus, Haiku, Sonnet mit Version, Vorschau.",
+  "author": {
+    "name": "Prompt-Optimierer"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prompt",
+    "prompt-engineering",
+    "haiku",
+    "sonnet",
+    "deutsch"
+  ],
+  "displayName": "Prompt-Optimierer"
+}
